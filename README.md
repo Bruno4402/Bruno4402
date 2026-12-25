@@ -32,7 +32,7 @@
 - **Languages & Computing:** Python · GNU Octave · Arduino · LaTeX
 - **Data & ML:** PyTorch · PyTorch Lightning · Scikit-learn · Optuna · NumPy · Pandas · SciPy
 - **Visualization:** Matplotlib · Seaborn
-- **Workflow & Viz:** Git · VS Code · Jupyter Lab 
+- **Environment:** Git · VS Code · Jupyter Lab 
 
 ---
 
