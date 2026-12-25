@@ -12,7 +12,7 @@
 
 ---
 
-### 🔬 Research & Projects
+### 🔬 Research & projects
 
 - **[Tiamat](https://github.com/Bruno4402/Tiamat.git)** — Benchmarking multiple ML regression models to predict the average score of the top 500 schools in ENEM 2025.
 - **[Cubo_Gelatinoso](https://github.com/Bruno4402/Cubo_Gelatinoso.git)** — Introductory ML project using k-NN regression to model materials energy/properties.
@@ -21,7 +21,7 @@
 
 ---
 
-### 🧠 Core Interests
+### 🧠 Core interests
 - Machine learning and data analysis
 - Computational physics and chemistry
 - Quantum chemistry and molecular modeling
@@ -30,7 +30,7 @@
 
 ---
 
-### ⚙️ Tech Stack
+### ⚙️ Tools I use
 
 - **Languages & Computing:** Python · GNU Octave · Arduino · LaTeX
 - **Data & ML:** PyTorch · PyTorch Lightning · Scikit-learn · Optuna · NumPy · Pandas · SciPy
@@ -39,7 +39,7 @@
 
 ---
 
-### 📊 GitHub Activity
+### 📊 GitHub activity
 
 <p align="left">
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=Bruno4402&show_icons=true&hide_border=true&theme=transparent&title_color=0969DA&icon_color=0969DA&text_color=57606A" alt="GitHub Stats" />
