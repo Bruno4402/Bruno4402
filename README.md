@@ -7,9 +7,6 @@
 > **Undergraduate student in Science and Technology at Ilum Escola de Ciência (CNPEM)** · Campinas, SP  
 > Exploring the intersection of **materials science**, **mathematical modeling**, and **machine learning** for physical and chemical systems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruno-bini-camargo-5046a3381/)
-[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:bruno2610007@ilum.cnpem.br)
-
 ---
 
 ### 🔬 Research & projects
@@ -62,7 +59,7 @@
   <a href="mailto:bruno2610007@ilum.cnpem.br">
     <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Email" />
   </a>
-  <a href="https://lattes.cnpq.br/SEU_ID_LATTES">
+  <a href="https://busca-cv-lattes.cnpq.br/curriculo/9647924196744891">
     <img src="https://img.shields.io/badge/Lattes-00529B?style=for-the-badge" height="32" alt="Lattes" />
   </a>
 </p>
